@@ -1,0 +1,29 @@
+skup,model,uzorak,accuracy,precision,recall,specificnost,f1,kappa,roc_auc
+Samo nutritivna tablica,Stablo odlučivanja,trening,0.867,0.902,0.8748,0.855,0.8882,0.724,0.9282
+Samo nutritivna tablica,Stablo odlučivanja,cv,0.757,0.8071,0.7869,0.7115,0.7962,0.4952,0.8126
+Samo nutritivna tablica,Stablo odlučivanja,test,0.7588,0.8021,0.7979,0.6992,0.8,0.4964,0.8149
+Samo nutritivna tablica,Bagging,trening,0.9555,0.9515,0.976,0.9241,0.9636,0.9063,0.9913
+Samo nutritivna tablica,Bagging,cv,0.8031,0.8287,0.8508,0.7304,0.8392,0.5854,0.8793
+Samo nutritivna tablica,Bagging,test,0.8087,0.8204,0.875,0.7073,0.8468,0.5927,0.8696
+Samo nutritivna tablica,Slučajna šuma,trening,0.9962,0.9973,0.9964,0.9959,0.9969,0.9922,0.9997
+Samo nutritivna tablica,Slučajna šuma,cv,0.8284,0.8449,0.8775,0.7535,0.8607,0.6374,0.8954
+Samo nutritivna tablica,Slučajna šuma,test,0.8135,0.8316,0.867,0.7317,0.849,0.6055,0.8818
+Samo nutritivna tablica,Boosting,trening,0.9362,0.9374,0.9583,0.9024,0.9477,0.8658,0.9845
+Samo nutritivna tablica,Boosting,cv,0.8059,0.8335,0.8482,0.7413,0.8407,0.5922,0.8826
+Samo nutritivna tablica,Boosting,test,0.7926,0.808,0.8617,0.687,0.834,0.5585,0.8582
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,trening,0.9126,0.9265,0.929,0.8875,0.9277,0.8171,0.9533
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,cv,0.8707,0.8838,0.905,0.8184,0.894,0.7282,0.9273
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,test,0.8569,0.8689,0.8989,0.7927,0.8837,0.698,0.9143
+"Tablica, broj sastojaka i kategorija",Bagging,trening,0.9608,0.9622,0.9734,0.9417,0.9678,0.9179,0.9952
+"Tablica, broj sastojaka i kategorija",Bagging,cv,0.8889,0.8966,0.9227,0.8374,0.9093,0.766,0.9477
+"Tablica, broj sastojaka i kategorija",Bagging,test,0.8794,0.893,0.9096,0.8333,0.9012,0.7466,0.9313
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,trening,0.9844,0.985,0.9893,0.977,0.9872,0.9674,0.9994
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,cv,0.8932,0.8957,0.9325,0.8333,0.9135,0.7742,0.9546
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,test,0.8826,0.8835,0.9282,0.813,0.9053,0.7512,0.9415
+"Tablica, broj sastojaka i kategorija",Boosting,trening,0.9689,0.9692,0.9796,0.9526,0.9744,0.9348,0.9964
+"Tablica, broj sastojaka i kategorija",Boosting,cv,0.8921,0.9031,0.9209,0.8482,0.9117,0.7732,0.9508
+"Tablica, broj sastojaka i kategorija",Boosting,test,0.8746,0.886,0.9096,0.8211,0.8976,0.7359,0.9406
+bez modela,Uvijek NOVA 4,trening,0.6041,0.6041,1,0,0.7532,0,0.5
+bez modela,Uvijek NOVA 4,test,0.6045,0.6045,1,0,0.7535,0,0.5
+bez modela,Pravilo: barem 7 sastojaka,trening,0.8729,0.8635,0.9378,0.7737,0.8991,0.728,0.9192
+bez modela,Pravilo: barem 7 sastojaka,test,0.8553,0.8522,0.9202,0.7561,0.8849,0.6909,0.9213

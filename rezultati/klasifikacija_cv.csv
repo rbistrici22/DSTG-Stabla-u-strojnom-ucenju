@@ -1,0 +1,57 @@
+skup,model,metrika,vrijednost,std_pogreska
+Samo nutritivna tablica,Stablo odlučivanja,accuracy,0.757,0.01
+Samo nutritivna tablica,Stablo odlučivanja,f_meas,0.7962,0.0088
+Samo nutritivna tablica,Stablo odlučivanja,kap,0.4952,0.0209
+Samo nutritivna tablica,Stablo odlučivanja,precision,0.8071,0.0098
+Samo nutritivna tablica,Stablo odlučivanja,recall,0.7869,0.0127
+Samo nutritivna tablica,Stablo odlučivanja,roc_auc,0.8126,0.0123
+Samo nutritivna tablica,Stablo odlučivanja,spec,0.7115,0.0183
+Samo nutritivna tablica,Bagging,accuracy,0.8031,0.0113
+Samo nutritivna tablica,Bagging,f_meas,0.8392,0.0093
+Samo nutritivna tablica,Bagging,kap,0.5854,0.0238
+Samo nutritivna tablica,Bagging,precision,0.8287,0.0104
+Samo nutritivna tablica,Bagging,recall,0.8508,0.012
+Samo nutritivna tablica,Bagging,roc_auc,0.8793,0.0079
+Samo nutritivna tablica,Bagging,spec,0.7304,0.0184
+Samo nutritivna tablica,Slučajna šuma,accuracy,0.8284,0.0078
+Samo nutritivna tablica,Slučajna šuma,f_meas,0.8607,0.0063
+Samo nutritivna tablica,Slučajna šuma,kap,0.6374,0.0166
+Samo nutritivna tablica,Slučajna šuma,precision,0.8449,0.0077
+Samo nutritivna tablica,Slučajna šuma,recall,0.8775,0.0082
+Samo nutritivna tablica,Slučajna šuma,roc_auc,0.8954,0.0061
+Samo nutritivna tablica,Slučajna šuma,spec,0.7535,0.0138
+Samo nutritivna tablica,Boosting,accuracy,0.8059,0.0111
+Samo nutritivna tablica,Boosting,f_meas,0.8407,0.0091
+Samo nutritivna tablica,Boosting,kap,0.5922,0.0232
+Samo nutritivna tablica,Boosting,precision,0.8335,0.0095
+Samo nutritivna tablica,Boosting,recall,0.8482,0.0098
+Samo nutritivna tablica,Boosting,roc_auc,0.8826,0.0091
+Samo nutritivna tablica,Boosting,spec,0.7413,0.0151
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,accuracy,0.8707,0.0066
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,f_meas,0.894,0.0058
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,kap,0.7282,0.0133
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,precision,0.8838,0.004
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,recall,0.905,0.0104
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,roc_auc,0.9273,0.0056
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,spec,0.8184,0.0068
+"Tablica, broj sastojaka i kategorija",Bagging,accuracy,0.8889,0.0086
+"Tablica, broj sastojaka i kategorija",Bagging,f_meas,0.9093,0.007
+"Tablica, broj sastojaka i kategorija",Bagging,kap,0.766,0.018
+"Tablica, broj sastojaka i kategorija",Bagging,precision,0.8966,0.0071
+"Tablica, broj sastojaka i kategorija",Bagging,recall,0.9227,0.0088
+"Tablica, broj sastojaka i kategorija",Bagging,roc_auc,0.9477,0.0054
+"Tablica, broj sastojaka i kategorija",Bagging,spec,0.8374,0.0116
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,accuracy,0.8932,0.0085
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,f_meas,0.9135,0.0068
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,kap,0.7742,0.0181
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,precision,0.8957,0.0089
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,recall,0.9325,0.0077
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,roc_auc,0.9546,0.0051
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,spec,0.8333,0.0153
+"Tablica, broj sastojaka i kategorija",Boosting,accuracy,0.8921,0.0083
+"Tablica, broj sastojaka i kategorija",Boosting,f_meas,0.9117,0.0067
+"Tablica, broj sastojaka i kategorija",Boosting,kap,0.7732,0.0177
+"Tablica, broj sastojaka i kategorija",Boosting,precision,0.9031,0.0087
+"Tablica, broj sastojaka i kategorija",Boosting,recall,0.9209,0.0078
+"Tablica, broj sastojaka i kategorija",Boosting,roc_auc,0.9508,0.0053
+"Tablica, broj sastojaka i kategorija",Boosting,spec,0.8482,0.0149

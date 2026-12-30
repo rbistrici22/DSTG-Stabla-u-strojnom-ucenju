@@ -1,0 +1,25 @@
+skup,model,hiperparametar,vrijednost
+Samo nutritivna tablica,Stablo odlučivanja,cost_complexity,2.852507350716971e-10
+Samo nutritivna tablica,Stablo odlučivanja,tree_depth,10
+Samo nutritivna tablica,Stablo odlučivanja,min_n,14
+Samo nutritivna tablica,Bagging,cost_complexity,3.5991714911805823e-10
+Samo nutritivna tablica,Bagging,tree_depth,14
+Samo nutritivna tablica,Bagging,min_n,8
+Samo nutritivna tablica,Slučajna šuma,mtry,2
+Samo nutritivna tablica,Slučajna šuma,min_n,4
+Samo nutritivna tablica,Boosting,trees,411
+Samo nutritivna tablica,Boosting,min_n,4
+Samo nutritivna tablica,Boosting,tree_depth,7
+Samo nutritivna tablica,Boosting,learn_rate,0.022711044010436325
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,cost_complexity,2.7381664644522175e-8
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,tree_depth,11
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,min_n,22
+"Tablica, broj sastojaka i kategorija",Bagging,cost_complexity,3.5991714911805823e-10
+"Tablica, broj sastojaka i kategorija",Bagging,tree_depth,14
+"Tablica, broj sastojaka i kategorija",Bagging,min_n,8
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,mtry,2
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,min_n,7
+"Tablica, broj sastojaka i kategorija",Boosting,trees,411
+"Tablica, broj sastojaka i kategorija",Boosting,min_n,4
+"Tablica, broj sastojaka i kategorija",Boosting,tree_depth,7
+"Tablica, broj sastojaka i kategorija",Boosting,learn_rate,0.022711044010436325
