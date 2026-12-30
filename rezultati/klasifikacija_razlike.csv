@@ -1,0 +1,11 @@
+prvi,drugi,samo_prvi_tocan,samo_drugi_tocan,razlika_tocnosti,p_mcnemar
+suma_tablica,stablo_tablica,63,29,0.0547,5e-4
+suma_tablica,bagging_tablica,26,23,0.0048,0.7754
+suma_tablica,boosting_tablica,24,11,0.0209,0.041
+suma_prosireno,stablo_prosireno,29,13,0.0257,0.0195
+suma_prosireno,bagging_prosireno,11,9,0.0032,0.8238
+suma_prosireno,boosting_prosireno,14,9,0.008,0.4049
+suma_prosireno,suma_tablica,69,26,0.0691,0
+suma_tablica,pravilo,47,73,-0.0418,0.0221
+suma_prosireno,pravilo,26,9,0.0273,0.006
+stablo_prosireno,pravilo,25,24,0.0016,1

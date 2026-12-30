@@ -5,7 +5,7 @@ Projekt iz kolegija DSTG na temu **Stabla u strojnom učenju**. Na prehrambenim 
 | | Klasifikacija | Regresija |
 |---|---|---|
 | Pitanje | Je li proizvod ultraprerađen (NOVA 4)? | Koliko šećera ima na 100 g? |
-| Metrike | accuracy, precision, recall, F1, ROC AUC | RMSE, MAE, R² |
+| Metrike | accuracy, precision, recall, specifičnost, F1, kappa, ROC AUC | RMSE, MAE, R² |
 
 Zadaci i napredak: [glavni issue](https://github.com/rbistrici22/DSTG-Stabla-u-strojnom-ucenju/issues/14)
 
@@ -51,6 +51,28 @@ proizvodi <- read_tsv(
 ```
 
 Barkod se čita kao tekst jer neki počinju nulom. Zato datoteku nemojte spremati iz Excela.
+
+## Pokretanje
+
+Skripte se pokreću redom, iz glavne mape projekta.
+
+| Skripta | Što radi |
+|---|---|
+| `R/01_ciscenje.R` | čisti podatke i dijeli ih na trening i test |
+| `R/02_klasifikacija_treniranje.R` | bira hiperparametre 10-strukom cross-validacijom, samo na trening skupu |
+| `R/03_klasifikacija_rezultati.R` | trenira konačne modele, jednom ih provjerava na testu i sprema tablice i grafove |
+
+Skripta `02` koristi 8 jezgri procesora. Može se pokrenuti i samo za neke modele:
+
+```
+Rscript R/02_klasifikacija_treniranje.R suma_tablica boosting_prosireno
+```
+
+Potrebni paketi:
+
+```r
+install.packages(c("tidyverse", "tidymodels", "baguette", "ranger", "xgboost", "rpart.plot", "mirai"))
+```
 
 ## Licence
 
