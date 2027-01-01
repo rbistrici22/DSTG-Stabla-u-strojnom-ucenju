@@ -1,0 +1,65 @@
+skup,model,prediktor,pad_auc,sd
+Samo nutritivna tablica,Stablo odlučivanja,seceri,0.1281,0.0143
+Samo nutritivna tablica,Stablo odlučivanja,sol,0.0829,0.0122
+Samo nutritivna tablica,Stablo odlučivanja,bjelancevine,0.0794,0.0127
+Samo nutritivna tablica,Stablo odlučivanja,masti,0.0794,0.0107
+Samo nutritivna tablica,Stablo odlučivanja,ugljikohidrati,0.0656,0.0118
+Samo nutritivna tablica,Stablo odlučivanja,energija_kcal,0.0443,0.0055
+Samo nutritivna tablica,Stablo odlučivanja,zasicene_masti,0.0217,0.0062
+Samo nutritivna tablica,Bagging,seceri,0.1074,0.0142
+Samo nutritivna tablica,Bagging,sol,0.1029,0.0113
+Samo nutritivna tablica,Bagging,bjelancevine,0.0783,0.0092
+Samo nutritivna tablica,Bagging,ugljikohidrati,0.0556,0.0079
+Samo nutritivna tablica,Bagging,zasicene_masti,0.0269,0.0056
+Samo nutritivna tablica,Bagging,energija_kcal,0.0257,0.0036
+Samo nutritivna tablica,Bagging,masti,0.0254,0.0046
+Samo nutritivna tablica,Slučajna šuma,bjelancevine,0.0705,0.0082
+Samo nutritivna tablica,Slučajna šuma,sol,0.0603,0.007
+Samo nutritivna tablica,Slučajna šuma,ugljikohidrati,0.0559,0.0073
+Samo nutritivna tablica,Slučajna šuma,seceri,0.0542,0.0062
+Samo nutritivna tablica,Slučajna šuma,masti,0.027,0.0066
+Samo nutritivna tablica,Slučajna šuma,energija_kcal,0.0238,0.0033
+Samo nutritivna tablica,Slučajna šuma,zasicene_masti,0.0229,0.0051
+Samo nutritivna tablica,Boosting,bjelancevine,0.08,0.01
+Samo nutritivna tablica,Boosting,sol,0.0727,0.0084
+Samo nutritivna tablica,Boosting,seceri,0.0693,0.0108
+Samo nutritivna tablica,Boosting,zasicene_masti,0.0514,0.007
+Samo nutritivna tablica,Boosting,ugljikohidrati,0.0452,0.0072
+Samo nutritivna tablica,Boosting,energija_kcal,0.0342,0.0052
+Samo nutritivna tablica,Boosting,masti,0.0198,0.0038
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,broj_sastojaka,0.3429,0.0204
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,kategorija,0.0281,0.0055
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,ugljikohidrati,0.0158,0.0043
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,bjelancevine,0.0097,0.0039
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,zasicene_masti,0.0075,0.0029
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,sol,0.0055,0.0019
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,masti,1e-4,7e-4
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,seceri,-7e-4,0.0023
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,energija_kcal,-0.0043,0.0027
+"Tablica, broj sastojaka i kategorija",Bagging,broj_sastojaka,0.3048,0.0187
+"Tablica, broj sastojaka i kategorija",Bagging,kategorija,0.0282,0.0059
+"Tablica, broj sastojaka i kategorija",Bagging,ugljikohidrati,0.0084,0.0036
+"Tablica, broj sastojaka i kategorija",Bagging,seceri,0.0046,0.0017
+"Tablica, broj sastojaka i kategorija",Bagging,bjelancevine,0.0042,0.0028
+"Tablica, broj sastojaka i kategorija",Bagging,sol,0.0037,0.0018
+"Tablica, broj sastojaka i kategorija",Bagging,energija_kcal,0.0023,0.0021
+"Tablica, broj sastojaka i kategorija",Bagging,masti,-0,0.0018
+"Tablica, broj sastojaka i kategorija",Bagging,zasicene_masti,-8e-4,0.0017
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,broj_sastojaka,0.2549,0.0174
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,kategorija,0.0123,0.0037
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,seceri,0.008,0.0022
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,bjelancevine,0.0079,0.0029
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,ugljikohidrati,0.0065,0.0028
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,sol,0.0061,0.0023
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,zasicene_masti,0.0031,0.0015
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,masti,0.003,0.0019
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,energija_kcal,0.0019,0.0023
+"Tablica, broj sastojaka i kategorija",Boosting,broj_sastojaka,0.30620000000000003,0.0176
+"Tablica, broj sastojaka i kategorija",Boosting,ugljikohidrati,0.0118,0.0027
+"Tablica, broj sastojaka i kategorija",Boosting,kategorija,0.0106,0.0019
+"Tablica, broj sastojaka i kategorija",Boosting,masti,0.0066,0.0025
+"Tablica, broj sastojaka i kategorija",Boosting,bjelancevine,0.0065,0.0031
+"Tablica, broj sastojaka i kategorija",Boosting,seceri,0.0063,0.0027
+"Tablica, broj sastojaka i kategorija",Boosting,sol,0.0057,0.0024
+"Tablica, broj sastojaka i kategorija",Boosting,energija_kcal,0.0046,0.0022
+"Tablica, broj sastojaka i kategorija",Boosting,zasicene_masti,0.0041,0.001

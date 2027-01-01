@@ -1,0 +1,9 @@
+skup,model,auc,srednja_pogreska,medijan_pogreske,udio_velikih
+Samo nutritivna tablica,Stablo odlučivanja,0.8149,0.2808,0.1213,0.2412
+Samo nutritivna tablica,Bagging,0.8696,0.2688,0.1682,0.1913
+Samo nutritivna tablica,Slučajna šuma,0.8818,0.2695,0.1875,0.1865
+Samo nutritivna tablica,Boosting,0.8582,0.2671,0.1496,0.2074
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,0.9143,0.1803,0.0625,0.1431
+"Tablica, broj sastojaka i kategorija",Bagging,0.9313,0.1761,0.056,0.1206
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,0.9415,0.1908,0.0914,0.1174
+"Tablica, broj sastojaka i kategorija",Boosting,0.9406,0.1626,0.036,0.1254
