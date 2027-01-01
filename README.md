@@ -61,6 +61,9 @@ Skripte se pokreću redom, iz glavne mape projekta.
 | `R/01_ciscenje.R` | čisti podatke i dijeli ih na trening i test |
 | `R/02_klasifikacija_treniranje.R` | bira hiperparametre 10-strukom cross-validacijom, samo na trening skupu |
 | `R/03_klasifikacija_rezultati.R` | trenira konačne modele, jednom ih provjerava na testu i sprema tablice i grafove |
+| `R/opis_podataka.R` | crta grafove za opis podataka; treba samo skriptu `01` |
+| `R/rucni_primjer.R` | provjerava ručni izračun grananja iz teorije; treba samo skriptu `01` |
+| `R/dalex_klasifikacija.R` | objašnjava klasifikacijske modele (DALEX, DALEXtra); treba skriptu `03`, traje oko 5 minuta |
 
 Skripta `02` koristi 8 jezgri procesora. Može se pokrenuti i samo za neke modele:
 
@@ -71,7 +74,7 @@ Rscript R/02_klasifikacija_treniranje.R suma_tablica boosting_prosireno
 Potrebni paketi:
 
 ```r
-install.packages(c("tidyverse", "tidymodels", "baguette", "ranger", "xgboost", "rpart.plot", "mirai"))
+install.packages(c("tidyverse", "tidymodels", "baguette", "ranger", "xgboost", "rpart.plot", "mirai", "DALEX", "DALEXtra"))
 ```
 
 ## Licence
