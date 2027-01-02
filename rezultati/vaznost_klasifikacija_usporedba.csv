@@ -1,0 +1,17 @@
+skup,prediktor,gini_udio,pad_auc,boruta_z,boruta_odluka,poredak_gini,poredak_permutacija,poredak_boruta,prosjecni_poredak
+Samo nutritivna tablica,bjelancevine,0.1533,0.0705,47.2796,Potvrđen,4,1,1,2
+Samo nutritivna tablica,sol,0.159,0.0603,46.0097,Potvrđen,2,2,2,2
+Samo nutritivna tablica,seceri,0.1628,0.0542,42.4298,Potvrđen,1,4,3,2.6667
+Samo nutritivna tablica,ugljikohidrati,0.1552,0.0559,39.6503,Potvrđen,3,3,4,3.3333
+Samo nutritivna tablica,masti,0.1243,0.027,36.1352,Potvrđen,6,5,5,5.3333
+Samo nutritivna tablica,energija_kcal,0.1343,0.0238,33.3746,Potvrđen,5,6,7,6
+Samo nutritivna tablica,zasicene_masti,0.1111,0.0229,35.1575,Potvrđen,7,7,6,6.6667
+"Tablica, broj sastojaka i kategorija",broj_sastojaka,0.4531,0.2549,104.3446,Potvrđen,1,1,1,1
+"Tablica, broj sastojaka i kategorija",kategorija,0.0745,0.0123,32.9901,Potvrđen,5,2,2,3
+"Tablica, broj sastojaka i kategorija",seceri,0.0799,0.008,25.9272,Potvrđen,2,3,5,3.3333
+"Tablica, broj sastojaka i kategorija",bjelancevine,0.0656,0.0079,28.2949,Potvrđen,6,4,3,4.3333
+"Tablica, broj sastojaka i kategorija",sol,0.0785,0.0061,27.412,Potvrđen,3,6,4,4.3333
+"Tablica, broj sastojaka i kategorija",ugljikohidrati,0.0763,0.0065,25.1865,Potvrđen,4,5,6,5
+"Tablica, broj sastojaka i kategorija",energija_kcal,0.0609,0.0019,23.4973,Potvrđen,7,9,7,7.6667
+"Tablica, broj sastojaka i kategorija",masti,0.0587,0.003,21.5355,Potvrđen,8,8,8,8
+"Tablica, broj sastojaka i kategorija",zasicene_masti,0.0525,0.0031,20.3226,Potvrđen,9,7,9,8.3333

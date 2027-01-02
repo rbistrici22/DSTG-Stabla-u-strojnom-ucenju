@@ -1,0 +1,25 @@
+skup,model,permutirano,pad_auc,sd
+Samo nutritivna tablica,Stablo odlučivanja,masti,0.0791,0.0095
+Samo nutritivna tablica,Stablo odlučivanja,zajedno,0.0974,0.0115
+Samo nutritivna tablica,Stablo odlučivanja,zasicene_masti,0.022,0.0061
+Samo nutritivna tablica,Bagging,masti,0.0255,0.0046
+Samo nutritivna tablica,Bagging,zajedno,0.0836,0.0111
+Samo nutritivna tablica,Bagging,zasicene_masti,0.028,0.0074
+Samo nutritivna tablica,Slučajna šuma,masti,0.0261,0.0055
+Samo nutritivna tablica,Slučajna šuma,zajedno,0.0941,0.0119
+Samo nutritivna tablica,Slučajna šuma,zasicene_masti,0.0257,0.0041
+Samo nutritivna tablica,Boosting,masti,0.0199,0.0037
+Samo nutritivna tablica,Boosting,zajedno,0.0995,0.0116
+Samo nutritivna tablica,Boosting,zasicene_masti,0.0505,0.0087
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,masti,1e-4,7e-4
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,zajedno,0.0078,0.0028
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,zasicene_masti,0.0079,0.0024
+"Tablica, broj sastojaka i kategorija",Bagging,masti,0,0.0015
+"Tablica, broj sastojaka i kategorija",Bagging,zajedno,5e-4,0.0021
+"Tablica, broj sastojaka i kategorija",Bagging,zasicene_masti,-3e-4,0.0017
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,masti,0.0031,0.0021
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,zajedno,0.0081,0.0028
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,zasicene_masti,0.0035,0.0015
+"Tablica, broj sastojaka i kategorija",Boosting,masti,0.0051,0.0014
+"Tablica, broj sastojaka i kategorija",Boosting,zajedno,0.0082,0.0024
+"Tablica, broj sastojaka i kategorija",Boosting,zasicene_masti,0.0038,0.0015

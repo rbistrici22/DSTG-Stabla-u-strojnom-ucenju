@@ -1,0 +1,65 @@
+skup,model,prediktor,mjera,vrijednost,udio
+Samo nutritivna tablica,Stablo odlučivanja,seceri,smanjenje Ginija,186.7769,0.1882
+Samo nutritivna tablica,Stablo odlučivanja,bjelancevine,smanjenje Ginija,151.3882,0.1526
+Samo nutritivna tablica,Stablo odlučivanja,masti,smanjenje Ginija,144.8743,0.146
+Samo nutritivna tablica,Stablo odlučivanja,ugljikohidrati,smanjenje Ginija,142.4749,0.1436
+Samo nutritivna tablica,Stablo odlučivanja,energija_kcal,smanjenje Ginija,128.298,0.1293
+Samo nutritivna tablica,Stablo odlučivanja,sol,smanjenje Ginija,119.7955,0.1207
+Samo nutritivna tablica,Stablo odlučivanja,zasicene_masti,smanjenje Ginija,118.712,0.1196
+Samo nutritivna tablica,Bagging,energija_kcal,smanjenje Ginija,255.0552,0.1578
+Samo nutritivna tablica,Bagging,seceri,smanjenje Ginija,247.6464,0.1532
+Samo nutritivna tablica,Bagging,ugljikohidrati,smanjenje Ginija,239.6868,0.1483
+Samo nutritivna tablica,Bagging,masti,smanjenje Ginija,230.885,0.1429
+Samo nutritivna tablica,Bagging,bjelancevine,smanjenje Ginija,225.3757,0.1394
+Samo nutritivna tablica,Bagging,sol,smanjenje Ginija,212.7737,0.1317
+Samo nutritivna tablica,Bagging,zasicene_masti,smanjenje Ginija,204.7756,0.1267
+Samo nutritivna tablica,Slučajna šuma,seceri,smanjenje Ginija,135.7478,0.1628
+Samo nutritivna tablica,Slučajna šuma,sol,smanjenje Ginija,132.6388,0.159
+Samo nutritivna tablica,Slučajna šuma,ugljikohidrati,smanjenje Ginija,129.4162,0.1552
+Samo nutritivna tablica,Slučajna šuma,bjelancevine,smanjenje Ginija,127.8611,0.1533
+Samo nutritivna tablica,Slučajna šuma,energija_kcal,smanjenje Ginija,112.0446,0.1343
+Samo nutritivna tablica,Slučajna šuma,masti,smanjenje Ginija,103.6415,0.1243
+Samo nutritivna tablica,Slučajna šuma,zasicene_masti,smanjenje Ginija,92.674,0.1111
+Samo nutritivna tablica,Boosting,seceri,gain,0.2068,0.2068
+Samo nutritivna tablica,Boosting,sol,gain,0.2,0.2
+Samo nutritivna tablica,Boosting,bjelancevine,gain,0.1526,0.1526
+Samo nutritivna tablica,Boosting,masti,gain,0.1269,0.1269
+Samo nutritivna tablica,Boosting,ugljikohidrati,gain,0.1237,0.1237
+Samo nutritivna tablica,Boosting,zasicene_masti,gain,0.1046,0.1046
+Samo nutritivna tablica,Boosting,energija_kcal,gain,0.0855,0.0855
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,broj_sastojaka,smanjenje Ginija,515.6722,0.5346
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,sol,smanjenje Ginija,88.1892,0.0914
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,ugljikohidrati,smanjenje Ginija,86.0075,0.0892
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,kategorija,smanjenje Ginija,83.3494,0.0864
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,seceri,smanjenje Ginija,65.152,0.0675
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,energija_kcal,smanjenje Ginija,56.8911,0.059
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,bjelancevine,smanjenje Ginija,27.4547,0.0285
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,masti,smanjenje Ginija,21.524,0.0223
+"Tablica, broj sastojaka i kategorija",Stablo odlučivanja,zasicene_masti,smanjenje Ginija,20.292,0.021
+"Tablica, broj sastojaka i kategorija",Bagging,broj_sastojaka,smanjenje Ginija,537.3867,0.3659
+"Tablica, broj sastojaka i kategorija",Bagging,ugljikohidrati,smanjenje Ginija,145.8569,0.0993
+"Tablica, broj sastojaka i kategorija",Bagging,sol,smanjenje Ginija,144.8178,0.0986
+"Tablica, broj sastojaka i kategorija",Bagging,energija_kcal,smanjenje Ginija,127.2644,0.0867
+"Tablica, broj sastojaka i kategorija",Bagging,seceri,smanjenje Ginija,118.0156,0.0804
+"Tablica, broj sastojaka i kategorija",Bagging,masti,smanjenje Ginija,102.149,0.0696
+"Tablica, broj sastojaka i kategorija",Bagging,zasicene_masti,smanjenje Ginija,100.3038,0.0683
+"Tablica, broj sastojaka i kategorija",Bagging,bjelancevine,smanjenje Ginija,96.5855,0.0658
+"Tablica, broj sastojaka i kategorija",Bagging,kategorija,smanjenje Ginija,96.1452,0.0655
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,broj_sastojaka,smanjenje Ginija,368.2051,0.4531
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,seceri,smanjenje Ginija,64.9338,0.0799
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,sol,smanjenje Ginija,63.761,0.0785
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,ugljikohidrati,smanjenje Ginija,61.967,0.0763
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,kategorija,smanjenje Ginija,60.5421,0.0745
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,bjelancevine,smanjenje Ginija,53.3072,0.0656
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,energija_kcal,smanjenje Ginija,49.5057,0.0609
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,masti,smanjenje Ginija,47.6994,0.0587
+"Tablica, broj sastojaka i kategorija",Slučajna šuma,zasicene_masti,smanjenje Ginija,42.6555,0.0525
+"Tablica, broj sastojaka i kategorija",Boosting,broj_sastojaka,gain,0.6383,0.6383
+"Tablica, broj sastojaka i kategorija",Boosting,bjelancevine,gain,0.0717,0.0717
+"Tablica, broj sastojaka i kategorija",Boosting,sol,gain,0.0645,0.0645
+"Tablica, broj sastojaka i kategorija",Boosting,ugljikohidrati,gain,0.049,0.049
+"Tablica, broj sastojaka i kategorija",Boosting,energija_kcal,gain,0.0448,0.0448
+"Tablica, broj sastojaka i kategorija",Boosting,masti,gain,0.0415,0.0415
+"Tablica, broj sastojaka i kategorija",Boosting,seceri,gain,0.0368,0.0368
+"Tablica, broj sastojaka i kategorija",Boosting,zasicene_masti,gain,0.0283,0.0283
+"Tablica, broj sastojaka i kategorija",Boosting,kategorija,gain,0.0251,0.0251

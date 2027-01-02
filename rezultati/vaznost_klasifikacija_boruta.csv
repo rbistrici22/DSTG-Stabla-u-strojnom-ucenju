@@ -1,0 +1,17 @@
+skup,prediktor,odluka,prosjek,medijan,najmanje,najvise,najjaca_kopija,broj_prolaza
+Samo nutritivna tablica,bjelancevine,Potvrđen,47.2796,47.6303,43.1547,50.0371,2.9096,10
+Samo nutritivna tablica,sol,Potvrđen,46.0097,46.125,42.9496,49.824,2.9096,10
+Samo nutritivna tablica,seceri,Potvrđen,42.4298,42.4196,40.8409,44.1321,2.9096,10
+Samo nutritivna tablica,ugljikohidrati,Potvrđen,39.6503,39.6705,36.2991,41.4082,2.9096,10
+Samo nutritivna tablica,masti,Potvrđen,36.1352,36.1612,34.5201,37.1454,2.9096,10
+Samo nutritivna tablica,zasicene_masti,Potvrđen,35.1575,35.2102,33.5552,36.0436,2.9096,10
+Samo nutritivna tablica,energija_kcal,Potvrđen,33.3746,33.0776,32.4504,34.7955,2.9096,10
+"Tablica, broj sastojaka i kategorija",broj_sastojaka,Potvrđen,104.3446,105.8194,98.0586,109.7214,4.3708,10
+"Tablica, broj sastojaka i kategorija",kategorija,Potvrđen,32.9901,33.1094,29.7038,34.6073,4.3708,10
+"Tablica, broj sastojaka i kategorija",bjelancevine,Potvrđen,28.2949,28.2361,26.9248,29.3828,4.3708,10
+"Tablica, broj sastojaka i kategorija",sol,Potvrđen,27.412,27.4473,26.2221,29.4938,4.3708,10
+"Tablica, broj sastojaka i kategorija",seceri,Potvrđen,25.9272,26.0799,24.617,27.1152,4.3708,10
+"Tablica, broj sastojaka i kategorija",ugljikohidrati,Potvrđen,25.1865,25.3569,23.9261,26.3659,4.3708,10
+"Tablica, broj sastojaka i kategorija",energija_kcal,Potvrđen,23.4973,23.2679,22.4048,25.146,4.3708,10
+"Tablica, broj sastojaka i kategorija",masti,Potvrđen,21.5355,21.4675,20.6103,22.6166,4.3708,10
+"Tablica, broj sastojaka i kategorija",zasicene_masti,Potvrđen,20.3226,20.1546,19.1116,21.5318,4.3708,10

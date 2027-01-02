@@ -64,6 +64,7 @@ Skripte se pokreću redom, iz glavne mape projekta.
 | `R/opis_podataka.R` | crta grafove za opis podataka; treba samo skriptu `01` |
 | `R/rucni_primjer.R` | provjerava ručni izračun grananja iz teorije; treba samo skriptu `01` |
 | `R/dalex_klasifikacija.R` | objašnjava klasifikacijske modele (DALEX, DALEXtra); treba skriptu `03`, traje oko 5 minuta |
+| `R/vaznost_klasifikacija.R` | određuje važnost prediktora i pokreće Borutu; treba skripte `03` i `dalex_klasifikacija`, traje oko minutu i pol |
 
 Skripta `02` koristi 8 jezgri procesora. Može se pokrenuti i samo za neke modele:
 
@@ -74,7 +75,7 @@ Rscript R/02_klasifikacija_treniranje.R suma_tablica boosting_prosireno
 Potrebni paketi:
 
 ```r
-install.packages(c("tidyverse", "tidymodels", "baguette", "ranger", "xgboost", "rpart.plot", "mirai", "DALEX", "DALEXtra"))
+install.packages(c("tidyverse", "tidymodels", "baguette", "ranger", "xgboost", "rpart.plot", "mirai", "DALEX", "DALEXtra", "Boruta"))
 ```
 
 ## Licence

@@ -1,0 +1,193 @@
+skup,kategorija_proizvoda,prediktor,broj,prosjek,udio_negativnih
+Samo nutritivna tablica,Alkoholna pića,sol,15,0.0628,0.4
+Samo nutritivna tablica,Alkoholna pića,zasicene_masti,15,0.0513,0.3333
+Samo nutritivna tablica,Alkoholna pića,masti,15,0.0349,0.3333
+Samo nutritivna tablica,Alkoholna pića,energija_kcal,15,0.0117,0.4
+Samo nutritivna tablica,Alkoholna pića,ugljikohidrati,15,0.011,0.4
+Samo nutritivna tablica,Alkoholna pića,bjelancevine,15,0.0091,0.6
+Samo nutritivna tablica,Alkoholna pića,seceri,15,0.0026,0.5333
+Samo nutritivna tablica,Bez kategorije,sol,219,0.0717,0.242
+Samo nutritivna tablica,Bez kategorije,bjelancevine,219,0.0615,0.2511
+Samo nutritivna tablica,Bez kategorije,ugljikohidrati,219,0.0607,0.2785
+Samo nutritivna tablica,Bez kategorije,seceri,219,0.0603,0.2466
+Samo nutritivna tablica,Bez kategorije,masti,219,0.0523,0.2146
+Samo nutritivna tablica,Bez kategorije,energija_kcal,219,0.0519,0.242
+Samo nutritivna tablica,Bez kategorije,zasicene_masti,219,0.0462,0.2648
+Samo nutritivna tablica,Dječja hrana,ugljikohidrati,1,0.0717,0
+Samo nutritivna tablica,Dječja hrana,seceri,1,0.052,0
+Samo nutritivna tablica,Dječja hrana,energija_kcal,1,-0.0154,1
+Samo nutritivna tablica,Dječja hrana,bjelancevine,1,-0.0173,1
+Samo nutritivna tablica,Dječja hrana,masti,1,-0.0786,1
+Samo nutritivna tablica,Dječja hrana,zasicene_masti,1,-0.1213,1
+Samo nutritivna tablica,Dječja hrana,sol,1,-0.1522,1
+Samo nutritivna tablica,Gotova jela,sol,62,0.11,0.2097
+Samo nutritivna tablica,Gotova jela,ugljikohidrati,62,0.0919,0.1935
+Samo nutritivna tablica,Gotova jela,masti,62,0.0688,0.1613
+Samo nutritivna tablica,Gotova jela,energija_kcal,62,0.0682,0.1452
+Samo nutritivna tablica,Gotova jela,seceri,62,0.0669,0.1774
+Samo nutritivna tablica,Gotova jela,bjelancevine,62,0.0561,0.1935
+Samo nutritivna tablica,Gotova jela,zasicene_masti,62,0.0454,0.2097
+Samo nutritivna tablica,Masti i umaci,energija_kcal,113,0.1095,0.2301
+Samo nutritivna tablica,Masti i umaci,masti,113,0.1059,0.1947
+Samo nutritivna tablica,Masti i umaci,sol,113,0.1026,0.1681
+Samo nutritivna tablica,Masti i umaci,seceri,113,0.0819,0.1858
+Samo nutritivna tablica,Masti i umaci,bjelancevine,113,0.0808,0.2212
+Samo nutritivna tablica,Masti i umaci,zasicene_masti,113,0.0783,0.1947
+Samo nutritivna tablica,Masti i umaci,ugljikohidrati,113,0.0756,0.2389
+Samo nutritivna tablica,Mlijeko i mliječni proizvodi,bjelancevine,267,0.1116,0.1723
+Samo nutritivna tablica,Mlijeko i mliječni proizvodi,ugljikohidrati,267,0.10780000000000001,0.1948
+Samo nutritivna tablica,Mlijeko i mliječni proizvodi,seceri,267,0.1034,0.1835
+Samo nutritivna tablica,Mlijeko i mliječni proizvodi,masti,267,0.0692,0.191
+Samo nutritivna tablica,Mlijeko i mliječni proizvodi,zasicene_masti,267,0.0644,0.2097
+Samo nutritivna tablica,Mlijeko i mliječni proizvodi,energija_kcal,267,0.061,0.1985
+Samo nutritivna tablica,Mlijeko i mliječni proizvodi,sol,267,0.0404,0.2584
+Samo nutritivna tablica,Pića,bjelancevine,161,0.1273,0.2298
+Samo nutritivna tablica,Pića,energija_kcal,161,0.0942,0.2795
+Samo nutritivna tablica,Pića,masti,161,0.0672,0.2857
+Samo nutritivna tablica,Pića,zasicene_masti,161,0.062,0.2484
+Samo nutritivna tablica,Pića,seceri,161,0.0603,0.3043
+Samo nutritivna tablica,Pića,ugljikohidrati,161,0.0563,0.3168
+Samo nutritivna tablica,Pića,sol,161,0.0402,0.3043
+Samo nutritivna tablica,"Riba, meso i jaja",ugljikohidrati,122,0.128,0.1803
+Samo nutritivna tablica,"Riba, meso i jaja",sol,122,0.1187,0.2459
+Samo nutritivna tablica,"Riba, meso i jaja",bjelancevine,122,0.0795,0.2213
+Samo nutritivna tablica,"Riba, meso i jaja",seceri,122,0.0713,0.2131
+Samo nutritivna tablica,"Riba, meso i jaja",masti,122,0.0564,0.2049
+Samo nutritivna tablica,"Riba, meso i jaja",zasicene_masti,122,0.054,0.2295
+Samo nutritivna tablica,"Riba, meso i jaja",energija_kcal,122,0.0525,0.2049
+Samo nutritivna tablica,Slane grickalice,ugljikohidrati,95,0.0833,0.2421
+Samo nutritivna tablica,Slane grickalice,sol,95,0.0811,0.2316
+Samo nutritivna tablica,Slane grickalice,bjelancevine,95,0.0761,0.2211
+Samo nutritivna tablica,Slane grickalice,masti,95,0.0757,0.1684
+Samo nutritivna tablica,Slane grickalice,energija_kcal,95,0.0592,0.1895
+Samo nutritivna tablica,Slane grickalice,seceri,95,0.0544,0.2526
+Samo nutritivna tablica,Slane grickalice,zasicene_masti,95,0.0542,0.1895
+Samo nutritivna tablica,Slatki proizvodi i grickalice,ugljikohidrati,370,0.0859,0.1297
+Samo nutritivna tablica,Slatki proizvodi i grickalice,bjelancevine,370,0.0806,0.1351
+Samo nutritivna tablica,Slatki proizvodi i grickalice,seceri,370,0.0642,0.1811
+Samo nutritivna tablica,Slatki proizvodi i grickalice,masti,370,0.064,0.1459
+Samo nutritivna tablica,Slatki proizvodi i grickalice,zasicene_masti,370,0.0563,0.1568
+Samo nutritivna tablica,Slatki proizvodi i grickalice,energija_kcal,370,0.0494,0.1324
+Samo nutritivna tablica,Slatki proizvodi i grickalice,sol,370,0.0276,0.2514
+Samo nutritivna tablica,Voće i povrće,zasicene_masti,95,0.1254,0.2
+Samo nutritivna tablica,Voće i povrće,sol,95,0.0915,0.2632
+Samo nutritivna tablica,Voće i povrće,masti,95,0.0896,0.2
+Samo nutritivna tablica,Voće i povrće,bjelancevine,95,0.0722,0.2526
+Samo nutritivna tablica,Voće i povrće,energija_kcal,95,0.0576,0.2947
+Samo nutritivna tablica,Voće i povrće,ugljikohidrati,95,0.0518,0.2632
+Samo nutritivna tablica,Voće i povrće,seceri,95,0.042,0.3158
+Samo nutritivna tablica,Žitarice i krumpir,sol,344,0.0819,0.2006
+Samo nutritivna tablica,Žitarice i krumpir,ugljikohidrati,344,0.0772,0.157
+Samo nutritivna tablica,Žitarice i krumpir,masti,344,0.0735,0.1919
+Samo nutritivna tablica,Žitarice i krumpir,seceri,344,0.0693,0.2035
+Samo nutritivna tablica,Žitarice i krumpir,bjelancevine,344,0.0644,0.2122
+Samo nutritivna tablica,Žitarice i krumpir,zasicene_masti,344,0.0619,0.1919
+Samo nutritivna tablica,Žitarice i krumpir,energija_kcal,344,0.0521,0.1831
+"Tablica, broj sastojaka i kategorija",Alkoholna pića,broj_sastojaka,15,0.2601,0.1333
+"Tablica, broj sastojaka i kategorija",Alkoholna pića,bjelancevine,15,0.0341,0.2667
+"Tablica, broj sastojaka i kategorija",Alkoholna pića,zasicene_masti,15,0.0244,0.3333
+"Tablica, broj sastojaka i kategorija",Alkoholna pića,masti,15,0.0226,0.2
+"Tablica, broj sastojaka i kategorija",Alkoholna pića,sol,15,0.0173,0.4
+"Tablica, broj sastojaka i kategorija",Alkoholna pića,energija_kcal,15,0.0152,0.2667
+"Tablica, broj sastojaka i kategorija",Alkoholna pića,kategorija,15,0.0114,0.2667
+"Tablica, broj sastojaka i kategorija",Alkoholna pića,seceri,15,0.0088,0.3333
+"Tablica, broj sastojaka i kategorija",Alkoholna pića,ugljikohidrati,15,-0.0043,0.4
+"Tablica, broj sastojaka i kategorija",Bez kategorije,broj_sastojaka,219,0.2077,0.1279
+"Tablica, broj sastojaka i kategorija",Bez kategorije,ugljikohidrati,219,0.026,0.2694
+"Tablica, broj sastojaka i kategorija",Bez kategorije,energija_kcal,219,0.026,0.1963
+"Tablica, broj sastojaka i kategorija",Bez kategorije,masti,219,0.0223,0.1872
+"Tablica, broj sastojaka i kategorija",Bez kategorije,seceri,219,0.02,0.2557
+"Tablica, broj sastojaka i kategorija",Bez kategorije,kategorija,219,0.02,0.2557
+"Tablica, broj sastojaka i kategorija",Bez kategorije,bjelancevine,219,0.0165,0.2877
+"Tablica, broj sastojaka i kategorija",Bez kategorije,sol,219,0.0162,0.274
+"Tablica, broj sastojaka i kategorija",Bez kategorije,zasicene_masti,219,0.0153,0.2466
+"Tablica, broj sastojaka i kategorija",Dječja hrana,broj_sastojaka,1,0.1635,0
+"Tablica, broj sastojaka i kategorija",Dječja hrana,kategorija,1,0.059,0
+"Tablica, broj sastojaka i kategorija",Dječja hrana,bjelancevine,1,0.0366,0
+"Tablica, broj sastojaka i kategorija",Dječja hrana,seceri,1,0.0328,0
+"Tablica, broj sastojaka i kategorija",Dječja hrana,sol,1,0.0094,0
+"Tablica, broj sastojaka i kategorija",Dječja hrana,energija_kcal,1,0.0079,0
+"Tablica, broj sastojaka i kategorija",Dječja hrana,zasicene_masti,1,0.0025,0
+"Tablica, broj sastojaka i kategorija",Dječja hrana,masti,1,-0.0168,1
+"Tablica, broj sastojaka i kategorija",Dječja hrana,ugljikohidrati,1,-0.0339,1
+"Tablica, broj sastojaka i kategorija",Gotova jela,broj_sastojaka,62,0.1985,0.1452
+"Tablica, broj sastojaka i kategorija",Gotova jela,ugljikohidrati,62,0.0381,0.1774
+"Tablica, broj sastojaka i kategorija",Gotova jela,energija_kcal,62,0.0349,0.1129
+"Tablica, broj sastojaka i kategorija",Gotova jela,sol,62,0.0286,0.1774
+"Tablica, broj sastojaka i kategorija",Gotova jela,masti,62,0.0219,0.1774
+"Tablica, broj sastojaka i kategorija",Gotova jela,kategorija,62,0.0204,0.2097
+"Tablica, broj sastojaka i kategorija",Gotova jela,seceri,62,0.0173,0.1613
+"Tablica, broj sastojaka i kategorija",Gotova jela,zasicene_masti,62,0.0144,0.1613
+"Tablica, broj sastojaka i kategorija",Gotova jela,bjelancevine,62,0.0142,0.2742
+"Tablica, broj sastojaka i kategorija",Masti i umaci,broj_sastojaka,113,0.173,0.2124
+"Tablica, broj sastojaka i kategorija",Masti i umaci,masti,113,0.0452,0.1947
+"Tablica, broj sastojaka i kategorija",Masti i umaci,sol,113,0.0442,0.2389
+"Tablica, broj sastojaka i kategorija",Masti i umaci,kategorija,113,0.043,0.2478
+"Tablica, broj sastojaka i kategorija",Masti i umaci,ugljikohidrati,113,0.0423,0.2124
+"Tablica, broj sastojaka i kategorija",Masti i umaci,seceri,113,0.0422,0.2035
+"Tablica, broj sastojaka i kategorija",Masti i umaci,energija_kcal,113,0.0377,0.1858
+"Tablica, broj sastojaka i kategorija",Masti i umaci,zasicene_masti,113,0.0373,0.177
+"Tablica, broj sastojaka i kategorija",Masti i umaci,bjelancevine,113,0.0324,0.177
+"Tablica, broj sastojaka i kategorija",Mlijeko i mliječni proizvodi,broj_sastojaka,267,0.2321,0.1049
+"Tablica, broj sastojaka i kategorija",Mlijeko i mliječni proizvodi,seceri,267,0.0437,0.1498
+"Tablica, broj sastojaka i kategorija",Mlijeko i mliječni proizvodi,kategorija,267,0.0379,0.1498
+"Tablica, broj sastojaka i kategorija",Mlijeko i mliječni proizvodi,ugljikohidrati,267,0.0365,0.1798
+"Tablica, broj sastojaka i kategorija",Mlijeko i mliječni proizvodi,masti,267,0.0356,0.1386
+"Tablica, broj sastojaka i kategorija",Mlijeko i mliječni proizvodi,bjelancevine,267,0.0341,0.1835
+"Tablica, broj sastojaka i kategorija",Mlijeko i mliječni proizvodi,energija_kcal,267,0.031,0.1423
+"Tablica, broj sastojaka i kategorija",Mlijeko i mliječni proizvodi,zasicene_masti,267,0.018,0.2097
+"Tablica, broj sastojaka i kategorija",Mlijeko i mliječni proizvodi,sol,267,0.0149,0.2772
+"Tablica, broj sastojaka i kategorija",Pića,broj_sastojaka,161,0.2644,0.0621
+"Tablica, broj sastojaka i kategorija",Pića,energija_kcal,161,0.0575,0.0994
+"Tablica, broj sastojaka i kategorija",Pića,masti,161,0.0572,0.0994
+"Tablica, broj sastojaka i kategorija",Pića,bjelancevine,161,0.057,0.1366
+"Tablica, broj sastojaka i kategorija",Pića,kategorija,161,0.0468,0.1491
+"Tablica, broj sastojaka i kategorija",Pića,ugljikohidrati,161,0.0432,0.1491
+"Tablica, broj sastojaka i kategorija",Pića,zasicene_masti,161,0.0431,0.0994
+"Tablica, broj sastojaka i kategorija",Pića,seceri,161,0.0351,0.1988
+"Tablica, broj sastojaka i kategorija",Pića,sol,161,0.0331,0.1366
+"Tablica, broj sastojaka i kategorija","Riba, meso i jaja",broj_sastojaka,122,0.2351,0.0984
+"Tablica, broj sastojaka i kategorija","Riba, meso i jaja",kategorija,122,0.047,0.1967
+"Tablica, broj sastojaka i kategorija","Riba, meso i jaja",ugljikohidrati,122,0.0456,0.1311
+"Tablica, broj sastojaka i kategorija","Riba, meso i jaja",sol,122,0.0449,0.1967
+"Tablica, broj sastojaka i kategorija","Riba, meso i jaja",seceri,122,0.0367,0.1721
+"Tablica, broj sastojaka i kategorija","Riba, meso i jaja",zasicene_masti,122,0.0279,0.1475
+"Tablica, broj sastojaka i kategorija","Riba, meso i jaja",masti,122,0.0269,0.1639
+"Tablica, broj sastojaka i kategorija","Riba, meso i jaja",bjelancevine,122,0.0254,0.2131
+"Tablica, broj sastojaka i kategorija","Riba, meso i jaja",energija_kcal,122,0.0215,0.2049
+"Tablica, broj sastojaka i kategorija",Slane grickalice,broj_sastojaka,95,0.1914,0.1368
+"Tablica, broj sastojaka i kategorija",Slane grickalice,ugljikohidrati,95,0.0491,0.1579
+"Tablica, broj sastojaka i kategorija",Slane grickalice,sol,95,0.0411,0.2316
+"Tablica, broj sastojaka i kategorija",Slane grickalice,energija_kcal,95,0.0358,0.2105
+"Tablica, broj sastojaka i kategorija",Slane grickalice,masti,95,0.0277,0.2
+"Tablica, broj sastojaka i kategorija",Slane grickalice,seceri,95,0.0245,0.2421
+"Tablica, broj sastojaka i kategorija",Slane grickalice,kategorija,95,0.0224,0.3263
+"Tablica, broj sastojaka i kategorija",Slane grickalice,bjelancevine,95,0.0222,0.2
+"Tablica, broj sastojaka i kategorija",Slane grickalice,zasicene_masti,95,0.0208,0.2105
+"Tablica, broj sastojaka i kategorija",Slatki proizvodi i grickalice,broj_sastojaka,370,0.144,0.0946
+"Tablica, broj sastojaka i kategorija",Slatki proizvodi i grickalice,kategorija,370,0.0421,0.1216
+"Tablica, broj sastojaka i kategorija",Slatki proizvodi i grickalice,ugljikohidrati,370,0.042,0.1135
+"Tablica, broj sastojaka i kategorija",Slatki proizvodi i grickalice,bjelancevine,370,0.0368,0.1324
+"Tablica, broj sastojaka i kategorija",Slatki proizvodi i grickalice,energija_kcal,370,0.0334,0.0892
+"Tablica, broj sastojaka i kategorija",Slatki proizvodi i grickalice,masti,370,0.025,0.1216
+"Tablica, broj sastojaka i kategorija",Slatki proizvodi i grickalice,seceri,370,0.0177,0.1919
+"Tablica, broj sastojaka i kategorija",Slatki proizvodi i grickalice,zasicene_masti,370,0.0174,0.1676
+"Tablica, broj sastojaka i kategorija",Slatki proizvodi i grickalice,sol,370,0.0129,0.2243
+"Tablica, broj sastojaka i kategorija",Voće i povrće,broj_sastojaka,95,0.2434,0.1263
+"Tablica, broj sastojaka i kategorija",Voće i povrće,kategorija,95,0.0496,0.1895
+"Tablica, broj sastojaka i kategorija",Voće i povrće,zasicene_masti,95,0.045,0.1684
+"Tablica, broj sastojaka i kategorija",Voće i povrće,masti,95,0.0366,0.1474
+"Tablica, broj sastojaka i kategorija",Voće i povrće,energija_kcal,95,0.0289,0.1684
+"Tablica, broj sastojaka i kategorija",Voće i povrće,bjelancevine,95,0.0249,0.1368
+"Tablica, broj sastojaka i kategorija",Voće i povrće,sol,95,0.0221,0.3158
+"Tablica, broj sastojaka i kategorija",Voće i povrće,ugljikohidrati,95,0.0186,0.1684
+"Tablica, broj sastojaka i kategorija",Voće i povrće,seceri,95,0.0144,0.3263
+"Tablica, broj sastojaka i kategorija",Žitarice i krumpir,broj_sastojaka,344,0.2029,0.1279
+"Tablica, broj sastojaka i kategorija",Žitarice i krumpir,sol,344,0.0379,0.2151
+"Tablica, broj sastojaka i kategorija",Žitarice i krumpir,ugljikohidrati,344,0.0365,0.1628
+"Tablica, broj sastojaka i kategorija",Žitarice i krumpir,masti,344,0.0318,0.1744
+"Tablica, broj sastojaka i kategorija",Žitarice i krumpir,seceri,344,0.0298,0.1919
+"Tablica, broj sastojaka i kategorija",Žitarice i krumpir,zasicene_masti,344,0.0252,0.2093
+"Tablica, broj sastojaka i kategorija",Žitarice i krumpir,energija_kcal,344,0.0245,0.1948
+"Tablica, broj sastojaka i kategorija",Žitarice i krumpir,bjelancevine,344,0.0224,0.218
+"Tablica, broj sastojaka i kategorija",Žitarice i krumpir,kategorija,344,0.017,0.25
