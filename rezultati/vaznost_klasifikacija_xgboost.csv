@@ -1,0 +1,17 @@
+skup,prediktor,gain,cover,frequency
+Samo nutritivna tablica,seceri,0.2068,0.1469,0.1442
+Samo nutritivna tablica,sol,0.2,0.1902,0.164
+Samo nutritivna tablica,bjelancevine,0.1526,0.131,0.1747
+Samo nutritivna tablica,masti,0.1269,0.1104,0.1257
+Samo nutritivna tablica,ugljikohidrati,0.1237,0.1051,0.1204
+Samo nutritivna tablica,zasicene_masti,0.1046,0.1987,0.1511
+Samo nutritivna tablica,energija_kcal,0.0855,0.1178,0.1197
+"Tablica, broj sastojaka i kategorija",broj_sastojaka,0.6383,0.2678,0.107
+"Tablica, broj sastojaka i kategorija",bjelancevine,0.0717,0.1057,0.1569
+"Tablica, broj sastojaka i kategorija",sol,0.0645,0.1098,0.1526
+"Tablica, broj sastojaka i kategorija",ugljikohidrati,0.049,0.0892,0.118
+"Tablica, broj sastojaka i kategorija",energija_kcal,0.0448,0.0891,0.1062
+"Tablica, broj sastojaka i kategorija",masti,0.0415,0.0892,0.1075
+"Tablica, broj sastojaka i kategorija",seceri,0.0368,0.0796,0.1067
+"Tablica, broj sastojaka i kategorija",zasicene_masti,0.0283,0.063,0.0832
+"Tablica, broj sastojaka i kategorija",kategorija,0.0251,0.1066,0.0619
